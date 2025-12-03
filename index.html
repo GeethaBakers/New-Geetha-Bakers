@@ -1,0 +1,1534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Geetha Bakers | Since 1987 - Traditional Kerala Bakery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary: #d4a574;
+            --secondary: #8b4513;
+            --accent: #f5deb3;
+            --dark: #5d4037;
+            --light: #fff8f0;
+            --text: #333333;
+            --kerala-green: #a59e11;
+            --kerala-gold: #4e23ab;
+        }
+        
+        body {
+            background-color: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Malayalam Font for Kerala Touch */
+        .malayalam-text {
+            font-family: 'Noto Sans Malayalam', sans-serif;
+        }
+        
+        /* Beautiful Fonts */
+        .elegant-font {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .modern-font {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        @keyframes slideInFromTop {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+        
+        .animate-fade-in-left {
+            animation: fadeInLeft 0.8s ease-out;
+        }
+        
+        .animate-fade-in-right {
+            animation: fadeInRight 0.8s ease-out;
+        }
+        
+        .animate-pulse-slow {
+            animation: pulse 2s infinite;
+        }
+        
+        .animate-slide-from-top {
+            animation: slideInFromTop 0.6s ease-out;
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, var(--kerala-green) 0%, var(--secondary) 100%);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo-image {
+            width: 90px;
+            height: 90px;
+            border-radius: 12px;
+            object-fit: cover;
+            /* border: 3px solid var(--kerala-gold); */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .logo-image:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+        
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .logo h1 {
+            font-size: 32px;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+        
+        .logo-subtitle {
+            font-size: 14px;
+            color: var(--kerala-gold);
+            font-style: italic;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            margin-top: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        
+        .nav-links li {
+            position: relative;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+            font-family: 'Poppins', sans-serif;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            padding: 8px 0;
+            position: relative;
+            letter-spacing: 0.5px;
+        }
+        
+        .nav-links a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--kerala-gold);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-links a:hover:after {
+            width: 100%;
+        }
+        
+        .nav-links a:hover {
+            color: var(--kerala-gold);
+            transform: translateY(-2px);
+        }
+        
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .header-actions i {
+            font-size: 20px;
+            cursor: pointer;
+            color: white;
+            transition: all 0.3s ease;
+            padding: 8px;
+            border-radius: 50%;
+        }
+        
+        .header-actions i:hover {
+            color: var(--kerala-gold);
+            transform: scale(1.2);
+            background: rgba(255,255,255,0.1);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(46, 139, 87, 0.8), rgba(139, 69, 19, 0.8)), url('https://images.unsplash.com/photo-1558961363-fa8fdf82db35?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0 L100,0 L100,100 Z" fill="rgba(255,255,255,0.1)"/></svg>');
+            background-size: 100% 100%;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero h2 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--kerala-gold) 0%, #ffed4e 100%);
+            color: var(--dark);
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-family: 'Poppins', sans-serif;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            transition: left 0.5s;
+        }
+        
+        .btn:hover:before {
+            left: 100%;
+        }
+        
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+        
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            color: white;
+            margin-left: 15px;
+        }
+        
+        /* Menu Section */
+        .menu-section {
+            display: none;
+            margin: 60px 0;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        
+        .menu-section.active {
+            display: block;
+            opacity: 1;
+            animation: fadeInUp 0.8s ease-out;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin: 60px 0 40px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.8rem;
+            color: var(--kerala-green);
+            position: relative;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--kerala-green), var(--kerala-gold));
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+        
+        .section-title p {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        /* Categories */
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+        
+        .category-card {
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.4s ease;
+            cursor: pointer;
+            position: relative;
+        }
+        
+        .category-card:hover {
+            transform: translateY(-15px) scale(1.03);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        
+        .category-card:after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, transparent 0%, rgba(46, 139, 87, 0.1) 100%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .category-card:hover:after {
+            opacity: 1;
+        }
+        
+        .category-img {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.5s ease;
+        }
+        
+        .category-card:hover .category-img {
+            transform: scale(1.1);
+        }
+        
+        .category-content {
+            padding: 25px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .category-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: var(--kerala-green);
+            font-family: 'Playfair Display', serif;
+        }
+        
+        /* Products Grid */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+        
+        .product-card {
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            transition: all 0.4s ease;
+            position: relative;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+        
+        .product-img {
+            height: 220px;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.5s ease;
+        }
+        
+        .product-card:hover .product-img {
+            transform: scale(1.05);
+        }
+        
+        .product-content {
+            padding: 25px;
+        }
+        
+        .product-content h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: var(--kerala-green);
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+        }
+        
+        .product-content p {
+            margin-bottom: 15px;
+            color: #666;
+            line-height: 1.5;
+            font-family: 'Poppins', sans-serif;
+            font-size: 14px;
+        }
+        
+        .product-price {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 10px;
+        }
+        
+        .price-container {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .price {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--secondary);
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .price:before {
+            content: '₹';
+            font-size: 1.2rem;
+        }
+        
+        .weight {
+            font-size: 0.9rem;
+            color: #888;
+            font-family: 'Poppins', sans-serif;
+            margin-top: 2px;
+        }
+        
+        /* WhatsApp Order Button */
+        .whatsapp-order {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-family: 'Poppins', sans-serif;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+        }
+        
+        .whatsapp-order:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
+        }
+        
+        .whatsapp-order i {
+            margin-right: 8px;
+            font-size: 1.2rem;
+        }
+        
+        /* About Section */
+        .about {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+        
+        .about-img {
+            height: 450px;
+            background: url('https://images.unsplash.com/photo-1558961363-fa8fdf82db35?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');
+            background-size: cover;
+            background-position: center;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+        
+        .about-content h2 {
+            font-size: 2.5rem;
+            color: var(--kerala-green);
+            margin-bottom: 20px;
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .about-content p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            line-height: 1.7;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        /* Contact Section */
+        .contact {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+        
+        .contact-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--kerala-green);
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .contact-detail {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+        
+        .contact-detail:hover {
+            transform: translateX(10px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+        
+        .contact-detail i {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--kerala-green) 0%, var(--secondary) 100%);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-size: 1.2rem;
+        }
+        
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .contact-form input:focus, .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--kerala-green);
+            box-shadow: 0 0 0 3px rgba(46, 139, 87, 0.1);
+        }
+        
+        .contact-form textarea {
+            height: 150px;
+            resize: vertical;
+        }
+        
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, var(--kerala-green) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 3px;
+            background-color: var(--kerala-gold);
+            bottom: 0;
+            left: 0;
+            border-radius: 2px;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            display: inline-block;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .footer-links a:hover {
+            color: var(--kerala-gold);
+            transform: translateX(5px);
+        }
+        
+        .social-links {
+            display: flex;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            margin-right: 10px;
+            color: white;
+            transition: all 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            background-color: var(--kerala-gold);
+            transform: translateY(-5px);
+            color: var(--dark);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.7);
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        /* Kerala Special Badge */
+        .kerala-badge {
+            background: linear-gradient(135deg, var(--kerala-green) 0%, var(--kerala-gold) 100%);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-left: 10px;
+            vertical-align: middle;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero h2 {
+                font-size: 2.8rem;
+            }
+            
+            .about, .contact {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .about-img {
+                height: 350px;
+            }
+            
+            .logo h1 {
+                font-size: 28px;
+            }
+            
+            .logo-image {
+                width: 75px;
+                height: 75px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-top {
+                flex-direction: column;
+                padding: 15px 0;
+                gap: 15px;
+            }
+            
+            .nav-links {
+                margin: 15px 0;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 20px;
+            }
+            
+            .nav-links li {
+                margin: 0;
+            }
+            
+            .hero {
+                height: 70vh;
+            }
+            
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+                position: absolute;
+                top: 20px;
+                right: 20px;
+            }
+            
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                text-align: center;
+                gap: 10px;
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .nav-links li {
+                margin: 5px 0;
+            }
+            
+            .logo {
+                justify-content: center;
+                text-align: center;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero {
+                height: 60vh;
+            }
+            
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+            
+            .btn {
+                padding: 12px 25px;
+                font-size: 0.9rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .categories, .products {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .logo h1 {
+                font-size: 24px;
+            }
+            
+            .logo-image {
+                width: 65px;
+                height: 65px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <img src="ngb.jpg" alt="New Geetha Bakers Logo" class="logo-image">
+                    <div class="logo-text">
+                        <h1 class="elegant-font">New Geetha Bakers</h1>
+                        <span class="logo-subtitle">Since 1987 • Varkala</span>
+                    </div>
+                </div>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#" onclick="showSection('home')">Home</a></li>
+                    <li><a href="#" onclick="showSection('menu')">Menu</a></li>
+                    <li><a href="#" onclick="showSection('about')">About</a></li>
+                    <li><a href="#" onclick="showSection('contact')">Contact</a></li>
+                </ul>
+                
+                <div class="header-actions">
+                    <i class="fas fa-search"></i>
+                    <i class="fas fa-shopping-cart"></i>
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home-section" class="menu-section active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content animate-slide-from-top">
+                    <h2 class="elegant-font">Welcome to New Geetha Bakers</h2>
+                    <p class="malayalam-text">കേരളത്തിന്റെ സ്വാദും സൗരഭ്യവും</p>
+                    <p class="modern-font">Traditional Kerala Bakery with 35+ Years of Excellence</p>
+                    <div style="margin-top: 30px;">
+                        <a href="#" class="btn" onclick="showSection('menu')">Explore Menu</a>
+                        <a href="https://wa.me/9995567576?text=Hi%20New%20Geetha%20Bakers!%20I%20would%20like%20to%20place%20an%20order." class="btn btn-whatsapp" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="container">
+            <div class="section-title">
+                <h2 class="elegant-font">Our Specialties</h2>
+                <p class="modern-font">Discover our wide range of traditional Kerala bakery items</p>
+            </div>
+            
+            <div class="categories">
+                <div class="category-card animate-fade-in-up" style="animation-delay: 0.1s;" onclick="showSection('menu')">
+                    <div class="category-img" style="background-image: url('White Truffle.jpeg')"></div>
+                    <div class="category-content">
+                        <h3 class="elegant-font">Cakes</h3>
+                        <p class="modern-font">Freshly baked cakes, pastries, and desserts</p>
+                    </div>
+                </div>
+                
+                <div class="category-card animate-fade-in-up" style="animation-delay: 0.2s;" onclick="showSection('menu')">
+                    <div class="category-img" style="background-image: url('https://images.unsplash.com/photo-1549931319-a545dcf3bc73?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+                    <div class="category-content">
+                        <h3 class="elegant-font">Fresh Breads</h3>
+                        <p class="modern-font">Daily fresh bread and bakery items</p>
+                    </div>
+                </div>
+                
+                <div class="category-card animate-fade-in-up" style="animation-delay: 0.3s;" onclick="showSection('menu')">
+                    <div class="category-img" style="background-image: url('https://images.unsplash.com/photo-1558961363-fa8fdf82db35?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+                    <div class="category-content">
+                        <h3 class="elegant-font">Cookies & Biscuits</h3>
+                        <p class="modern-font">Traditional Kerala cookies and snacks</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="container">
+            <div class="section-title">
+                <h2 class="elegant-font">Customer Favorites</h2>
+                <p class="modern-font">Most loved items from our bakery</p>
+            </div>
+            
+            <div class="products">
+                <div class="product-card animate-fade-in-left" style="animation-delay: 0.1s;">
+                    <div class="product-img" style="background-image: url('White Truffle.jpeg')"></div>
+                    <div class="product-content">
+                        <h3 class="elegant-font">White Truffle Cake <span class="kerala-badge">Special</span></h3>
+                        <p class="modern-font">Delicious white truffle flavored cake</p>
+                        <div class="product-price">
+                            <div class="price-container">
+                                <span class="price">999</span>
+                                <span class="weight">1 kg</span>
+                            </div>
+                            <button class="whatsapp-order" onclick="orderOnWhatsApp('White Truffle Cake (1kg)', 999)">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card animate-fade-in-left" style="animation-delay: 0.2s;">
+                    <div class="product-img" style="background-image: url('Oreo.jpeg')"></div>
+                    <div class="product-content">
+                        <h3 class="elegant-font">Oreo Cake</h3>
+                        <p class="modern-font">Crunchy oreo cookie cake with creamy filling</p>
+                        <div class="product-price">
+                            <div class="price-container">
+                                <span class="price">999</span>
+                                <span class="weight">1 kg</span>
+                            </div>
+                            <button class="whatsapp-order" onclick="orderOnWhatsApp('Oreo Cake (1kg)', 999)">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card animate-fade-in-left" style="animation-delay: 0.3s;">
+                    <div class="product-img" style="background-image: url('Vancho.jpeg')"></div>
+                    <div class="product-content">
+                        <h3 class="elegant-font">Vancho Cake <span class="kerala-badge">Popular</span></h3>
+                        <p class="modern-font">Perfect blend of vanilla and chocolate</p>
+                        <div class="product-price">
+                            <div class="price-container">
+                                <span class="price">999</span>
+                                <span class="weight">1 kg</span>
+                            </div>
+                            <button class="whatsapp-order" onclick="orderOnWhatsApp('Vancho Cake (1kg)', 999)">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- Menu Sections -->
+    <section id="menu-section" class="menu-section">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="elegant-font">Our Complete Menu</h2>
+                <p class="modern-font">Explore all our delicious bakery items</p>
+            </div>
+
+            <!-- Cakes Category -->
+            <div class="section-title" style="margin-top: 40px;">
+                <h3 class="elegant-font">Cakes</h3>
+            </div>
+            <div class="products">
+                <!-- White Truffle Cake -->
+                <div class="product-card animate-fade-in-up">
+                    <div class="product-img" style="background-image: url('White Truffle.jpeg')"></div>
+                    <div class="product-content">
+                        <h3 class="elegant-font">White Truffle Cake</h3>
+                        <p class="modern-font">Delicious white truffle flavored cake</p>
+                        <div class="product-price">
+                            <div class="price-container">
+                                <span class="price">999</span>
+                                <span class="weight">1 kg</span>
+                            </div>
+                            <button class="whatsapp-order" onclick="orderOnWhatsApp('White Truffle Cake (1kg)', 999)">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Oreo Cake -->
+                <div class="product-card animate-fade-in-up">
+                    <div class="product-img" style="background-image: url('Oreo.jpeg')"></div>
+                    <div class="product-content">
+                        <h3 class="elegant-font">Oreo Cake</h3>
+                        <p class="modern-font">Crunchy oreo cookie cake with creamy filling</p>
+                        <div class="product-price">
+                            <div class="price-container">
+                                <span class="price">999</span>
+                                <span class="weight">1 kg</span>
+                            </div>
+                            <button class="whatsapp-order" onclick="orderOnWhatsApp('Oreo Cake (1kg)', 999)">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vancho Cake -->
+                <div class="product-card animate-fade-in-up">
+                    <div class="product-img" style="background-image: url('Vancho.jpeg')"></div>
+                    <div class="product-content">
+                        <h3 class="elegant-font">Vancho Cake</h3>
+                        <p class="modern-font">Perfect blend of vanilla and chocolate</p>
+                        <div class="product-price">
+                            <div class="price-container">
+                                <span class="price">999</span>
+                                <span class="weight">1 kg</span>
+                            </div>
+                            <button class="whatsapp-order" onclick="orderOnWhatsApp('Vancho Cake (1kg)', 999)">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Red Velvet Cake -->
+                <div class="product-card animate-fade-in-up">
+                    <div class="product-img" style="background-image: url('Red Velvet.jpeg')"></div>
+                    <div class="product-content">
+                        <h3 class="elegant-font">Red Velvet Cake</h3>
+                        <p class="modern-font">Classic red velvet with cream cheese frosting</p>
+                        <div class="product-price">
+                            <div class="price-container">
+                                <span class="price">999</span>
+                                <span class="weight">1 kg</span>
+                            </div>
+                            <button class="whatsapp-order" onclick="orderOnWhatsApp('Red Velvet Cake (1kg)', 999)">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Choco Truffle Cake -->
+                <div class="product-card animate-fade-in-up">
+                    <div class="product-img" style="background-image: url('Choco Truffle.jpeg')"></div>
+                    <div class="product-content">
+                        <h3 class="elegant-font">Choco Truffle Cake</h3>
+                        <p class="modern-font">Rich chocolate truffle cake with ganache</p>
+                        <div class="product-price">
+                            <div class="price-container">
+                                <span class="price">999</span>
+                                <span class="weight">1 kg</span>
+                            </div>
+                            <button class="whatsapp-order" onclick="orderOnWhatsApp('Choco Truffle Cake (1kg)', 999)">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Black Forest Cake -->
+                <div class="product-card animate-fade-in-up">
+                    <div class="product-img" style="background-image: url('Black Forest.jpeg')"></div>
+                    <div class="product-content">
+                        <h3 class="elegant-font">Black Forest Cake</h3>
+                        <p class="modern-font">Classic black forest cake with cherries</p>
+                        <div class="product-price">
+                            <div class="price-container">
+                                <span class="price">999</span>
+                                <span class="weight">1 kg</span>
+                            </div>
+                            <button class="whatsapp-order" onclick="orderOnWhatsApp('Black Forest Cake (1kg)', 999)">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kiwi Cake -->
+                <div class="product-card animate-fade-in-up">
+                    <div class="product-img" style="background-image: url('Kiwi.jpeg')"></div>
+                    <div class="product-content">
+                        <h3 class="elegant-font">Kiwi Cake</h3>
+                        <p class="modern-font">Refreshing kiwi flavored cake with fresh fruits</p>
+                        <div class="product-price">
+                            <div class="price-container">
+                                <span class="price">999</span>
+                                <span class="weight">1 kg</span>
+                            </div>
+                            <button class="whatsapp-order" onclick="orderOnWhatsApp('Kiwi Cake (1kg)', 999)">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Breads Category -->
+            <div class="section-title" style="margin-top: 40px;">
+                <h3 class="elegant-font">Breads & Buns</h3>
+            </div>
+            <div class="products">
+                <div class="product-card animate-fade-in-up">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1549931319-a545dcf3bc73?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+                    <div class="product-content">
+                        <h3 class="elegant-font">White Bread</h3>
+                        <p class="modern-font">Soft and fresh white bread</p>
+                        <div class="product-price">
+                            <div class="price-container">
+                                <span class="price">35</span>
+                                <span class="weight">per loaf</span>
+                            </div>
+                            <button class="whatsapp-order" onclick="orderOnWhatsApp('White Bread', 35)">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card animate-fade-in-up">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1608198093002-ad4e005484ec?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+                    <div class="product-content">
+                        <h3 class="elegant-font">Brown Bread</h3>
+                        <p class="modern-font">Healthy brown bread</p>
+                        <div class="product-price">
+                            <div class="price-container">
+                                <span class="price">40</span>
+                                <span class="weight">per loaf</span>
+                            </div>
+                            <button class="whatsapp-order" onclick="orderOnWhatsApp('Brown Bread', 40)">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card animate-fade-in-up">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+                    <div class="product-content">
+                        <h3 class="elegant-font">Burger Buns</h3>
+                        <p class="modern-font">Soft burger buns</p>
+                        <div class="product-price">
+                            <div class="price-container">
+                                <span class="price">30</span>
+                                <span class="weight">pack of 4</span>
+                            </div>
+                            <button class="whatsapp-order" onclick="orderOnWhatsApp('Burger Buns', 30)">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Biscuits Category -->
+            <div class="section-title" style="margin-top: 40px;">
+                <h3 class="elegant-font">Cookies & Biscuits</h3>
+            </div>
+            <div class="products">
+                <div class="product-card animate-fade-in-up">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1558961363-fa8fdf82db35?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+                    <div class="product-content">
+                        <h3 class="elegant-font">Nice Biscuits</h3>
+                        <p class="modern-font">Sweet and crispy nice biscuits</p>
+                        <div class="product-price">
+                            <div class="price-container">
+                                <span class="price">25</span>
+                                <span class="weight">per pack</span>
+                            </div>
+                            <button class="whatsapp-order" onclick="orderOnWhatsApp('Nice Biscuits', 25)">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card animate-fade-in-up">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1499636136210-6f4ee915583e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+                    <div class="product-content">
+                        <h3 class="elegant-font">Marie Gold</h3>
+                        <p class="modern-font">Light and healthy Marie biscuits</p>
+                        <div class="product-price">
+                            <div class="price-container">
+                                <span class="price">20</span>
+                                <span class="weight">per pack</span>
+                            </div>
+                            <button class="whatsapp-order" onclick="orderOnWhatsApp('Marie Gold Biscuits', 20)">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card animate-fade-in-up">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1558961363-fa8fdf82db35?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80')"></div>
+                    <div class="product-content">
+                        <h3 class="elegant-font">Coconut Cookies</h3>
+                        <p class="modern-font">Traditional Kerala coconut cookies</p>
+                        <div class="product-price">
+                            <div class="price-container">
+                                <span class="price">50</span>
+                                <span class="weight">per pack</span>
+                            </div>
+                            <button class="whatsapp-order" onclick="orderOnWhatsApp('Coconut Cookies', 50)">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about-section" class="menu-section">
+        <div class="container">
+            <div class="about">
+                <div class="about-img animate-fade-in-left"></div>
+                <div class="about-content animate-fade-in-right">
+                    <h2 class="elegant-font">Our Story Since 1987</h2>
+                    <p class="malayalam-text modern-font">New Geetha Bakers : A Legacy of Freshness and Quality Since 1987</p>
+                    <p class="modern-font">For over three decades, New Geetha Bakers has been delighting customers with delicious treats made from the finest ingredients.</p>
+                    <p class="modern-font">Established in 1987, our journey has always been about bringing fresh, wholesome, and preservative-free baked goods from our oven straight to your table.</p>
+                    <p class="modern-font">Every product is crafted with quality, care, and love, ensuring that each bite reflects our passion for baking. Our commitment to purity means no added preservatives or artificial ingredients just authentic flavors made the traditional way.</p>
+                    <a href="#" class="btn" onclick="showSection('contact')">Visit Our Bakery</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact-section" class="menu-section">
+        <div class="container">
+            <div class="contact">
+                <div class="contact-info animate-fade-in-left">
+                    <h3 class="elegant-font">Visit Our Bakery</h3>
+                    <div class="contact-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4 class="modern-font">Location</h4>
+                            <p class="modern-font">New Geetha Bakers, Puthenchantha<br>Varkala, Trivandrum - 695141</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4 class="modern-font">Opening Hours</h4>
+                            <p class="modern-font">Monday - Sunday: 8:00 AM - 9:00 PM</p>
+                            <p class="modern-font">Holidays: 8:00 AM - 8:00 PM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4 class="modern-font">Phone</h4>
+                            <p class="modern-font">+91 9995567576</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4 class="modern-font">Email</h4>
+                            <p class="modern-font">geethabakers1987@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4 class="modern-font">WhatsApp Orders</h4>
+                            <p class="modern-font">+91 9995567576</p>
+                            <a href="https://wa.me/919995567576?text=Hi%20New%20Geetha%20Bakers!%20I%20would%20like%20to%20place%20an%20order." class="btn btn-whatsapp" style="margin-top: 10px; display: inline-block;" target="_blank">
+                                <i class="fab fa-whatsapp"></i> Order Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form animate-fade-in-right">
+                    <h3 class="elegant-font">Send us a Message</h3>
+                    <form id="contactForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="tel" placeholder="Your Phone Number" required>
+                        <input type="email" placeholder="Your Email">
+                        <textarea placeholder="Your Message" required></textarea>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3 class="elegant-font">New Geetha Bakers</h3>
+                    <p class="modern-font">Serving Kerala with authentic bakery products since 1987. Fresh, hygienic, and delicious!</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="elegant-font">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="showSection('home')">Home</a></li>
+                        <li><a href="#" onclick="showSection('menu')">Menu</a></li>
+                        <li><a href="#" onclick="showSection('about')">About Us</a></li>
+                        <li><a href="#" onclick="showSection('contact')">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="elegant-font">Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="showSection('menu')">Cakes</a></li>
+                        <li><a href="#" onclick="showSection('menu')">Breads & Buns</a></li>
+                        <li><a href="#" onclick="showSection('menu')">Cookies & Biscuits</a></li>
+                        <li><a href="#" onclick="showSection('menu')">Festival Specials</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="elegant-font">Contact Info</h3>
+                    <p class="modern-font"><i class="fas fa-map-marker-alt"></i> Puthenchantha, Varkala, Trivandrum </p>
+                    <p class="modern-font"><i class="fas fa-phone"></i> +91 9995567576</p>
+                    <p class="modern-font"><i class="fas fa-clock"></i> 8:00 AM - 9:00 PM</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 New Geetha Bakers. Since 1987. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ===============================
+        // CONFIGURATION
+        // ===============================
+        
+        const whatsappNumber = "919995567576";
+        const businessName = "New Geetha Bakers";
+        const businessAddress = "Puthenchantha, Varkala, Trivandrum - 695141";
+        
+        // ===============================
+        // END OF CONFIGURATION
+        // ===============================
+
+        // Menu Navigation Function
+        function showSection(sectionName) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.menu-section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // Show the selected section
+            const activeSection = document.getElementById(sectionName + '-section');
+            if (activeSection) {
+                activeSection.classList.add('active');
+            }
+            
+            // Close mobile menu if open
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.remove('active');
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+
+        // WhatsApp Order Function
+        function orderOnWhatsApp(productName, price) {
+            const message = `Hello ${businessName}! I would like to order:\n\nProduct: ${productName}\nPrice: ₹${price}\n\nDelivery to: [Your Address]\n\nFrom: ${window.location.href}`;
+            const encodedMessage = encodeURIComponent(message);
+            window.open(`https://wa.me/${whatsappNumber}?text=${encodedMessage}`, '_blank');
+        }
+
+        // Mobile Menu Toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        });
+
+        // Simple JavaScript for interactive elements
+        document.addEventListener('DOMContentLoaded', function() {
+            // Contact form submission
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    alert('Thank you for your message! We will contact you soon.');
+                    this.reset();
+                });
+            }
+            
+            // Add animation on scroll
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe all product and category cards
+            document.querySelectorAll('.product-card, .category-card').forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'linear-gradient(135deg, var(--kerala-green) 0%, var(--secondary) 100%)';
+                header.style.boxShadow = '0 4px 20px rgba(0,0,0,0.2)';
+            } else {
+                header.style.background = 'linear-gradient(135deg, var(--kerala-green) 0%, var(--secondary) 100%)';
+                header.style.boxShadow = '0 4px 20px rgba(0,0,0,0.15)';
+            }
+        });
+    </script>
+</body>
+</html>
